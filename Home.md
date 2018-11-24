@@ -2,4 +2,4 @@ Welcome to the cmn_binviewer wiki!
 
 ## Install Guides
 
-- [Fedora](#)
+- [Fedora](https://github.com/CroatianMeteorNetwork/cmn_binviewer/wiki/Fedora-Install-Guide)
